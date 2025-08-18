@@ -267,6 +267,4 @@ Default test users created by sample data command:
 3. Update documentation
 4. Use meaningful commit messages
 
-## License
 
-This project is part of the Automated Cyber Resilience (ACR) system development.
