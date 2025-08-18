@@ -11,7 +11,7 @@ from rest_framework_simplejwt.views import TokenObtainPairView
 from rest_framework_simplejwt.serializers import TokenObtainPairSerializer
 from .models import Agent, SystemSnapshot
 from .serializers import (
-    AgentSerializer, 
+    AgentSerializer,
     SystemSnapshotSerializer, 
     SnapshotSubmissionSerializer
 )
